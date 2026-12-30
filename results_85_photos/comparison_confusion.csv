@@ -1,0 +1,5 @@
+model,seeds,healthy_called_healthy_TN,healthy_called_rotten_FP,rotten_called_healthy_FN,rotten_called_rotten_TP
+Model 1 (from scratch),5,32.8,17.2,15.2,19.8
+Model 2 (MobileNetV2),5,39.2,10.8,11.0,24.0
+Model 3 (background removed),5,33.0,17.0,12.6,22.4
+"Model 3a (cropped, background kept)",5,31.2,18.8,11.0,24.0

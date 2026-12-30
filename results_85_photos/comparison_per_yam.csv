@@ -1,0 +1,18 @@
+yam,class,Model 1 (from scratch)_pct_correct,Model 2 (MobileNetV2)_pct_correct,Model 3 (background removed)_pct_correct,"Model 3a (cropped, background kept)_pct_correct"
+H01,healthy,28.0,44.0,44.0,12.0
+H02,healthy,16.0,80.0,80.0,72.0
+H03,healthy,100.0,64.0,56.0,76.0
+H04,healthy,64.0,72.0,32.0,16.0
+H05,healthy,100.0,100.0,80.0,100.0
+H06,healthy,72.0,100.0,96.0,100.0
+H07,healthy,64.0,100.0,76.0,84.0
+H08,healthy,92.0,100.0,72.0,100.0
+H09,healthy,60.0,84.0,72.0,28.0
+H10,healthy,60.0,40.0,52.0,36.0
+R01,rotten,52.0,92.0,100.0,100.0
+R02,rotten,84.0,40.0,32.0,40.0
+R03,rotten,32.0,92.0,72.0,92.0
+R04,rotten,36.0,60.0,92.0,76.0
+R05,rotten,52.0,56.0,64.0,44.0
+R06,rotten,48.0,84.0,68.0,80.0
+R07,rotten,92.0,56.0,20.0,48.0

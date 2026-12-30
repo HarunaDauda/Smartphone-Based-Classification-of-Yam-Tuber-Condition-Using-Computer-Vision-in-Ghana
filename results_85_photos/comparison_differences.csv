@@ -1,0 +1,33 @@
+new,old,metric,name,difference,ci95_low,ci95_high,clear,seeds_new_better
+Model 2 (MobileNetV2),Model 1 (from scratch),accuracy,Accuracy,0.1247,-0.0282,0.2706,no (interval includes 0),5 of 5
+Model 2 (MobileNetV2),Model 1 (from scratch),precision,Precision (rotten),0.1545,-0.0248,0.3276,no (interval includes 0),5 of 5
+Model 2 (MobileNetV2),Model 1 (from scratch),recall,Recall or sensitivity (rotten),0.12,-0.16,0.3829,no (interval includes 0),3 of 5
+Model 2 (MobileNetV2),Model 1 (from scratch),specificity,Specificity (healthy),0.128,-0.04,0.296,no (interval includes 0),2 of 5
+Model 2 (MobileNetV2),Model 1 (from scratch),f1,F1 score,0.1377,-0.0638,0.3333,no (interval includes 0),4 of 5
+Model 2 (MobileNetV2),Model 1 (from scratch),balanced_accuracy,Balanced accuracy,0.124,-0.038,0.2777,no (interval includes 0),5 of 5
+Model 2 (MobileNetV2),Model 1 (from scratch),mcc,Matthews correlation coefficient,0.25,-0.0672,0.5563,no (interval includes 0),5 of 5
+Model 2 (MobileNetV2),Model 1 (from scratch),yam_accuracy,Yam-level accuracy,0.2235,0.0353,0.4,yes,5 of 5
+Model 3 (background removed),Model 2 (MobileNetV2),accuracy,Accuracy,-0.0918,-0.1741,-0.0047,yes,0 of 5
+Model 3 (background removed),Model 2 (MobileNetV2),precision,Precision (rotten),-0.1211,-0.2474,-0.0234,yes,0 of 5
+Model 3 (background removed),Model 2 (MobileNetV2),recall,Recall or sensitivity (rotten),-0.0457,-0.2,0.1086,no (interval includes 0),1 of 5
+Model 3 (background removed),Model 2 (MobileNetV2),specificity,Specificity (healthy),-0.124,-0.216,-0.036,yes,0 of 5
+Model 3 (background removed),Model 2 (MobileNetV2),f1,F1 score,-0.0855,-0.2013,0.0229,no (interval includes 0),0 of 5
+Model 3 (background removed),Model 2 (MobileNetV2),balanced_accuracy,Balanced accuracy,-0.0849,-0.1732,0.0071,no (interval includes 0),0 of 5
+Model 3 (background removed),Model 2 (MobileNetV2),mcc,Matthews correlation coefficient,-0.174,-0.3541,0.0105,no (interval includes 0),0 of 5
+Model 3 (background removed),Model 2 (MobileNetV2),yam_accuracy,Yam-level accuracy,-0.1176,-0.2706,0.0,no (interval includes 0),1 of 5
+"Model 3a (cropped, background kept)",Model 2 (MobileNetV2),accuracy,Accuracy,-0.0941,-0.1835,-0.0118,yes,0 of 5
+"Model 3a (cropped, background kept)",Model 2 (MobileNetV2),precision,Precision (rotten),-0.1289,-0.2282,-0.0261,yes,0 of 5
+"Model 3a (cropped, background kept)",Model 2 (MobileNetV2),recall,Recall or sensitivity (rotten),0.0,-0.0629,0.0686,no (interval includes 0),2 of 5
+"Model 3a (cropped, background kept)",Model 2 (MobileNetV2),specificity,Specificity (healthy),-0.16,-0.304,-0.032,yes,0 of 5
+"Model 3a (cropped, background kept)",Model 2 (MobileNetV2),f1,F1 score,-0.0707,-0.1355,0.0006,no (interval includes 0),0 of 5
+"Model 3a (cropped, background kept)",Model 2 (MobileNetV2),balanced_accuracy,Balanced accuracy,-0.08,-0.1594,-0.0051,yes,0 of 5
+"Model 3a (cropped, background kept)",Model 2 (MobileNetV2),mcc,Matthews correlation coefficient,-0.1653,-0.32,-0.0152,yes,0 of 5
+"Model 3a (cropped, background kept)",Model 2 (MobileNetV2),yam_accuracy,Yam-level accuracy,-0.1882,-0.3529,-0.0353,yes,0 of 5
+Model 3 (background removed),"Model 3a (cropped, background kept)",accuracy,Accuracy,0.0024,-0.0918,0.0965,no (interval includes 0),2 of 5
+Model 3 (background removed),"Model 3a (cropped, background kept)",precision,Precision (rotten),0.0078,-0.121,0.0955,no (interval includes 0),2 of 5
+Model 3 (background removed),"Model 3a (cropped, background kept)",recall,Recall or sensitivity (rotten),-0.0457,-0.1657,0.08,no (interval includes 0),0 of 5
+Model 3 (background removed),"Model 3a (cropped, background kept)",specificity,Specificity (healthy),0.036,-0.096,0.176,no (interval includes 0),4 of 5
+Model 3 (background removed),"Model 3a (cropped, background kept)",f1,F1 score,-0.0148,-0.1219,0.0774,no (interval includes 0),1 of 5
+Model 3 (background removed),"Model 3a (cropped, background kept)",balanced_accuracy,Balanced accuracy,-0.0049,-0.0954,0.0869,no (interval includes 0),2 of 5
+Model 3 (background removed),"Model 3a (cropped, background kept)",mcc,Matthews correlation coefficient,-0.0088,-0.1912,0.1714,no (interval includes 0),2 of 5
+Model 3 (background removed),"Model 3a (cropped, background kept)",yam_accuracy,Yam-level accuracy,0.0706,-0.0824,0.2353,no (interval includes 0),4 of 5

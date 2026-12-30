@@ -1,0 +1,171 @@
+model,class,yam,photo,background,yam_area_share,attention_on_yam
+Model 1,healthy_yam,H01,1,soil or sack,0.416,0.432
+Model 2,healthy_yam,H01,1,soil or sack,0.416,0.712
+Model 1,healthy_yam,H01,2,soil or sack,0.357,0.348
+Model 2,healthy_yam,H01,2,soil or sack,0.357,0.61
+Model 1,healthy_yam,H01,3,soil or sack,0.547,0.622
+Model 2,healthy_yam,H01,3,soil or sack,0.547,0.854
+Model 1,healthy_yam,H01,4,soil or sack,0.489,0.468
+Model 2,healthy_yam,H01,4,soil or sack,0.489,0.588
+Model 1,healthy_yam,H01,5,soil or sack,0.834,0.799
+Model 2,healthy_yam,H01,5,soil or sack,0.834,0.703
+Model 1,healthy_yam,H02,1,soil or sack,0.228,0.148
+Model 2,healthy_yam,H02,1,soil or sack,0.228,0.416
+Model 1,healthy_yam,H02,2,soil or sack,0.247,0.269
+Model 2,healthy_yam,H02,2,soil or sack,0.247,0.442
+Model 1,healthy_yam,H02,3,soil or sack,0.558,0.656
+Model 2,healthy_yam,H02,3,soil or sack,0.558,0.878
+Model 1,healthy_yam,H02,4,soil or sack,0.485,0.175
+Model 2,healthy_yam,H02,4,soil or sack,0.485,0.88
+Model 1,healthy_yam,H02,5,soil or sack,0.779,0.785
+Model 2,healthy_yam,H02,5,soil or sack,0.779,0.923
+Model 1,healthy_yam,H03,1,soil or sack,0.352,0.257
+Model 2,healthy_yam,H03,1,soil or sack,0.352,0.716
+Model 1,healthy_yam,H03,2,soil or sack,0.183,0.141
+Model 2,healthy_yam,H03,2,soil or sack,0.183,0.048
+Model 1,healthy_yam,H03,3,soil or sack,0.346,0.697
+Model 2,healthy_yam,H03,3,soil or sack,0.346,0.694
+Model 1,healthy_yam,H03,4,soil or sack,0.504,0.766
+Model 2,healthy_yam,H03,4,soil or sack,0.504,0.948
+Model 1,healthy_yam,H03,5,soil or sack,0.697,0.724
+Model 2,healthy_yam,H03,5,soil or sack,0.697,0.927
+Model 1,healthy_yam,H04,1,soil or sack,0.258,0.352
+Model 2,healthy_yam,H04,1,soil or sack,0.258,0.471
+Model 1,healthy_yam,H04,2,soil or sack,0.277,0.336
+Model 2,healthy_yam,H04,2,soil or sack,0.277,0.41
+Model 1,healthy_yam,H04,3,soil or sack,0.476,0.415
+Model 2,healthy_yam,H04,3,soil or sack,0.476,0.859
+Model 1,healthy_yam,H04,4,soil or sack,0.547,0.879
+Model 2,healthy_yam,H04,4,soil or sack,0.547,0.828
+Model 1,healthy_yam,H04,5,soil or sack,0.634,0.837
+Model 2,healthy_yam,H04,5,soil or sack,0.634,0.931
+Model 1,healthy_yam,H05,1,patterned cloth,0.427,0.16
+Model 2,healthy_yam,H05,1,patterned cloth,0.427,0.606
+Model 1,healthy_yam,H05,2,patterned cloth,0.47,0.154
+Model 2,healthy_yam,H05,2,patterned cloth,0.47,0.465
+Model 1,healthy_yam,H05,3,patterned cloth,0.696,0.454
+Model 2,healthy_yam,H05,3,patterned cloth,0.696,0.771
+Model 1,healthy_yam,H05,4,patterned cloth,0.721,0.476
+Model 2,healthy_yam,H05,4,patterned cloth,0.721,0.83
+Model 1,healthy_yam,H05,5,patterned cloth,0.596,0.408
+Model 2,healthy_yam,H05,5,patterned cloth,0.596,0.793
+Model 1,healthy_yam,H06,1,patterned cloth,0.254,0.069
+Model 2,healthy_yam,H06,1,patterned cloth,0.254,0.252
+Model 1,healthy_yam,H06,2,patterned cloth,0.209,0.081
+Model 2,healthy_yam,H06,2,patterned cloth,0.209,0.178
+Model 1,healthy_yam,H06,3,patterned cloth,0.524,0.238
+Model 2,healthy_yam,H06,3,patterned cloth,0.524,0.525
+Model 1,healthy_yam,H06,4,patterned cloth,0.306,0.136
+Model 2,healthy_yam,H06,4,patterned cloth,0.306,0.427
+Model 1,healthy_yam,H06,5,patterned cloth,0.527,0.175
+Model 2,healthy_yam,H06,5,patterned cloth,0.527,0.733
+Model 1,healthy_yam,H07,1,patterned cloth,0.319,0.087
+Model 2,healthy_yam,H07,1,patterned cloth,0.319,0.406
+Model 1,healthy_yam,H07,2,patterned cloth,0.323,0.104
+Model 2,healthy_yam,H07,2,patterned cloth,0.323,0.469
+Model 1,healthy_yam,H07,3,patterned cloth,0.646,0.282
+Model 2,healthy_yam,H07,3,patterned cloth,0.646,0.486
+Model 1,healthy_yam,H07,4,patterned cloth,0.263,0.12
+Model 2,healthy_yam,H07,4,patterned cloth,0.263,0.22
+Model 1,healthy_yam,H07,5,patterned cloth,0.577,0.241
+Model 2,healthy_yam,H07,5,patterned cloth,0.577,0.572
+Model 1,healthy_yam,H08,1,patterned cloth,0.333,0.113
+Model 2,healthy_yam,H08,1,patterned cloth,0.333,0.393
+Model 1,healthy_yam,H08,2,patterned cloth,0.351,0.072
+Model 2,healthy_yam,H08,2,patterned cloth,0.351,0.355
+Model 1,healthy_yam,H08,3,patterned cloth,0.658,0.497
+Model 2,healthy_yam,H08,3,patterned cloth,0.658,0.799
+Model 1,healthy_yam,H08,4,patterned cloth,0.521,0.231
+Model 2,healthy_yam,H08,4,patterned cloth,0.521,0.884
+Model 1,healthy_yam,H08,5,patterned cloth,0.72,0.215
+Model 2,healthy_yam,H08,5,patterned cloth,0.72,0.562
+Model 1,healthy_yam,H09,1,soil or sack,0.294,0.137
+Model 2,healthy_yam,H09,1,soil or sack,0.294,0.305
+Model 1,healthy_yam,H09,2,soil or sack,0.329,0.318
+Model 2,healthy_yam,H09,2,soil or sack,0.329,0.529
+Model 1,healthy_yam,H09,3,soil or sack,0.634,0.423
+Model 2,healthy_yam,H09,3,soil or sack,0.634,0.851
+Model 1,healthy_yam,H09,4,soil or sack,0.616,0.837
+Model 2,healthy_yam,H09,4,soil or sack,0.616,0.905
+Model 1,healthy_yam,H09,5,soil or sack,0.486,0.54
+Model 2,healthy_yam,H09,5,soil or sack,0.486,0.81
+Model 1,healthy_yam,H10,1,soil or sack,0.307,0.139
+Model 2,healthy_yam,H10,1,soil or sack,0.307,0.508
+Model 1,healthy_yam,H10,2,soil or sack,0.331,0.314
+Model 2,healthy_yam,H10,2,soil or sack,0.331,0.619
+Model 1,healthy_yam,H10,3,soil or sack,0.559,0.563
+Model 2,healthy_yam,H10,3,soil or sack,0.559,0.754
+Model 1,healthy_yam,H10,4,soil or sack,0.559,0.724
+Model 2,healthy_yam,H10,4,soil or sack,0.559,0.891
+Model 1,healthy_yam,H10,5,soil or sack,0.504,0.63
+Model 2,healthy_yam,H10,5,soil or sack,0.504,0.816
+Model 1,rotten_yam,R01,1,soil or sack,0.284,0.064
+Model 2,rotten_yam,R01,1,soil or sack,0.284,0.597
+Model 1,rotten_yam,R01,2,soil or sack,0.361,0.108
+Model 2,rotten_yam,R01,2,soil or sack,0.361,0.573
+Model 1,rotten_yam,R01,3,soil or sack,0.301,0.338
+Model 2,rotten_yam,R01,3,soil or sack,0.301,0.549
+Model 1,rotten_yam,R01,4,soil or sack,0.457,0.663
+Model 2,rotten_yam,R01,4,soil or sack,0.457,0.73
+Model 1,rotten_yam,R01,5,soil or sack,0.824,0.94
+Model 2,rotten_yam,R01,5,soil or sack,0.824,0.945
+Model 1,rotten_yam,R02,1,soil or sack,0.337,0.081
+Model 2,rotten_yam,R02,1,soil or sack,0.337,0.579
+Model 1,rotten_yam,R02,2,soil or sack,0.303,0.098
+Model 2,rotten_yam,R02,2,soil or sack,0.303,0.44
+Model 1,rotten_yam,R02,3,soil or sack,0.346,0.619
+Model 2,rotten_yam,R02,3,soil or sack,0.346,0.668
+Model 1,rotten_yam,R02,4,soil or sack,0.125,0.241
+Model 2,rotten_yam,R02,4,soil or sack,0.125,0.136
+Model 1,rotten_yam,R02,5,soil or sack,0.316,0.351
+Model 2,rotten_yam,R02,5,soil or sack,0.316,0.306
+Model 1,rotten_yam,R03,1,soil or sack,0.216,0.014
+Model 2,rotten_yam,R03,1,soil or sack,0.216,0.198
+Model 1,rotten_yam,R03,2,soil or sack,0.309,0.061
+Model 2,rotten_yam,R03,2,soil or sack,0.309,0.416
+Model 1,rotten_yam,R03,3,soil or sack,0.265,0.243
+Model 2,rotten_yam,R03,3,soil or sack,0.265,0.354
+Model 1,rotten_yam,R03,4,soil or sack,0.415,0.288
+Model 2,rotten_yam,R03,4,soil or sack,0.415,0.442
+Model 1,rotten_yam,R03,5,soil or sack,0.134,0.123
+Model 2,rotten_yam,R03,5,soil or sack,0.134,0.17
+Model 1,rotten_yam,R04,1,soil or sack,0.474,0.822
+Model 2,rotten_yam,R04,1,soil or sack,0.474,0.635
+Model 1,rotten_yam,R04,2,soil or sack,0.265,0.174
+Model 2,rotten_yam,R04,2,soil or sack,0.265,0.479
+Model 1,rotten_yam,R04,3,soil or sack,0.294,0.096
+Model 2,rotten_yam,R04,3,soil or sack,0.294,0.445
+Model 1,rotten_yam,R04,4,soil or sack,0.312,0.189
+Model 2,rotten_yam,R04,4,soil or sack,0.312,0.508
+Model 1,rotten_yam,R04,5,soil or sack,0.212,0.342
+Model 2,rotten_yam,R04,5,soil or sack,0.212,0.377
+Model 1,rotten_yam,R05,1,soil or sack,0.209,0.118
+Model 2,rotten_yam,R05,1,soil or sack,0.209,0.362
+Model 1,rotten_yam,R05,2,soil or sack,0.315,0.097
+Model 2,rotten_yam,R05,2,soil or sack,0.315,0.555
+Model 1,rotten_yam,R05,3,soil or sack,0.724,0.244
+Model 2,rotten_yam,R05,3,soil or sack,0.724,0.851
+Model 1,rotten_yam,R05,4,soil or sack,0.44,0.673
+Model 2,rotten_yam,R05,4,soil or sack,0.44,0.362
+Model 1,rotten_yam,R05,5,soil or sack,0.575,0.593
+Model 2,rotten_yam,R05,5,soil or sack,0.575,0.692
+Model 1,rotten_yam,R06,1,soil or sack,0.634,0.526
+Model 2,rotten_yam,R06,1,soil or sack,0.634,0.772
+Model 1,rotten_yam,R06,2,soil or sack,0.631,0.33
+Model 2,rotten_yam,R06,2,soil or sack,0.631,0.701
+Model 1,rotten_yam,R06,3,soil or sack,0.39,0.328
+Model 2,rotten_yam,R06,3,soil or sack,0.39,0.528
+Model 1,rotten_yam,R06,4,soil or sack,0.351,0.275
+Model 2,rotten_yam,R06,4,soil or sack,0.351,0.482
+Model 1,rotten_yam,R06,5,soil or sack,0.53,0.544
+Model 2,rotten_yam,R06,5,soil or sack,0.53,0.571
+Model 1,rotten_yam,R07,1,soil or sack,0.279,0.099
+Model 2,rotten_yam,R07,1,soil or sack,0.279,0.557
+Model 1,rotten_yam,R07,2,soil or sack,0.29,0.156
+Model 2,rotten_yam,R07,2,soil or sack,0.29,0.618
+Model 1,rotten_yam,R07,3,soil or sack,0.353,0.14
+Model 2,rotten_yam,R07,3,soil or sack,0.353,0.617
+Model 1,rotten_yam,R07,4,soil or sack,0.346,0.034
+Model 2,rotten_yam,R07,4,soil or sack,0.346,0.371
+Model 1,rotten_yam,R07,5,soil or sack,0.696,0.641
+Model 2,rotten_yam,R07,5,soil or sack,0.696,0.803
